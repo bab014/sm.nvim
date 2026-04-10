@@ -1,0 +1,5 @@
+WRN 2026-04-09T19:09:10.509 ?.2        server_start:193: Failed to start server: operation not permitted: /run/user/1000/nvim.2.0
+WRN 2026-04-09T19:10:45.198 ?.2        server_start:193: Failed to start server: operation not permitted: /run/user/1000/nvim.2.0
+WRN 2026-04-09T19:10:58.203 ?.2        server_start:193: Failed to start server: operation not permitted: /run/user/1000/nvim.2.0
+WRN 2026-04-09T19:11:14.907 ?.2        server_start:193: Failed to start server: operation not permitted: /run/user/1000/nvim.2.0
+WRN 2026-04-09T19:11:54.224 ?.2        server_start:193: Failed to start server: operation not permitted: /run/user/1000/nvim.2.0
